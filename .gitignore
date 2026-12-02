@@ -1,0 +1,6 @@
+# El ejecutable se publica en Releases, no en el repositorio
+*.exe
+# Claves privadas de firma: nunca al repositorio
+*.pfx
+*.p12
+*.key
